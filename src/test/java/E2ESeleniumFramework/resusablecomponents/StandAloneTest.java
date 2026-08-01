@@ -75,7 +75,7 @@ public class StandAloneTest extends TestComponents {
 
     }
 
-    @Test
+
     public void githubChanges()
     {
         System.out.println("Today merging into newly create develop branch and then pulling and pushing code into it");
@@ -86,7 +86,7 @@ public class StandAloneTest extends TestComponents {
         System.out.println("adding new line here for merging");
     }
 
-    @Test
+
     public void github2Changes()
     {
         System.out.println("Today merging into newly create develop branch and then pulling and pushing code into it");
